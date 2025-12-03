@@ -1,0 +1,97 @@
+/* Estilos CSS simples para o site do Marcelo Personal Trainer */
+
+body {
+    background-color: #d7bb17; /* Cor amarela similar à logo (Gold) */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff; /* Fundo branco para o conteúdo principal */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.logo {
+    padding-bottom: 20px;
+}
+.logo img {
+    max-width: 250px;
+    height: auto;
+}
+h1, h2, h3 {
+    color: #333;
+    border-bottom: 2px solid #FFD700;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+p {
+    line-height: 1.6;
+    text-align: left;
+}
+.marcelo-foto, .fotos-evolu {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.photo-item {
+    width: 30%; /* Para que caibam 3 em uma linha */
+    margin-bottom: 20px;
+}
+.photo-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.evolu-foto {
+    width: 45%; /* Para que caibam 2 em uma linha */
+    margin-bottom: 20px;
+}
+.evolu-foto img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.preco {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 4px;
+    text-align: left;
+}
+.preco h3 {
+    border-bottom: none;
+    margin-top: 0;
+    padding-bottom: 0;
+    color: #FFD700;
+}
+.what-botao {
+    display: inline-block;
+    background-color: #25D366; /* Cor do WhatsApp */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+.what-botao:hover {
+    background-color: #1DA851;
+}
+.depoimento {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
